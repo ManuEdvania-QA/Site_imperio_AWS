@@ -10,6 +10,6 @@ Com o nosso apoio, a transição da sua empresa para a nuvem torna-se mais segur
 </a>
 
 <footer style="background-color:#f5f5f5; text-align:center; padding:20px;">
-  <img src="https://github.com/user-attachments/assets/235820d1-7a83-43d3-9925-e51e0076e8de" alt="Logo Império AWS" style="max-width:250px; height:250px;">
+  <img src="https://github.com/user-attachments/assets/235820d1-7a83-43d3-9925-e51e0076e8de" alt="Logo Império AWS" style="max-width:50px; height:auto;">
   <p style="font-size:14px; color:#333;">© 2026 Império AWS. Todos os direitos reservados.</p>
 </footer>
